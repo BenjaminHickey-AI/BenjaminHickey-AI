@@ -1,6 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=250&amp;color=0:00c6a7,100:1e90ff&amp;text=Benjamin%20Hickey&amp;fontSize=50&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=AI%20ML%20Fullstack%20Developer&amp;descSize=18&amp;descAlignY=62&amp;animation=twinkling" />
 
-<h1 align="center">Hello!</h1>
+<h1 align="center">Hello, Lets Get In Touch!</h1>
 
 <p align="center">
 Computer Science Graduate focused on AI/ML, Full-Stack Development, Cloud Infrastructure, and Software Engineering.
